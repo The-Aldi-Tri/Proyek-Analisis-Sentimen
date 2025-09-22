@@ -4,6 +4,7 @@
 - Path: **Machine Learning**
 - Course: **Belajar Fundamental Deep Learning**
 - Submission Pertama (1/2): **Proyek Analisis Sentimen**.
+- Nilai Submission: ⭐⭐⭐⭐⭐
 
 ## Kriteria Utama
 1. Data merupakan hasil scraping secara mandiri (minimal 3.000 sampel) 
